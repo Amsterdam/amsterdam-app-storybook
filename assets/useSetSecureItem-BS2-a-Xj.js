@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./react-CAfMLIKe.js";import{A as n,C as r,D as i,N as a}from"./service-8GS0gJ9-.js";var o,s;function c(){return(c=e((()=>{o=t(),r(),n(),s=()=>{let{setItem:e}=i();return(0,o.useCallback)((t,n)=>a(t,n).then(()=>{e(t)}),[e])}})))()}export{s as n,c as t};
