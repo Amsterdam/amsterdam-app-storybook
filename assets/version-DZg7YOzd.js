@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-BCiCTKAo.js";import{c as t,o as n}from"./development-X0nZ7Ylz.js";import{S as r,T as i,w as a}from"./getAllowedData-DDR7XQxK.js";var o;function s(){return(s=e((()=>{o=`1.31.0`})))()}var c,l,u;function d(){return(d=e((()=>{i(),s(),n(),c=r(),l=t?o:a(),u=`${l}.${c}`})))()}export{u as n,d as r,l as t};
