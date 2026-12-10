@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-BCiCTKAo.js";var t,n;function r(){return(r=e((()=>{t=function(e){return e.error=`error`,e.info=`info`,e.warning=`warning`,e}({}),n=function(e){return e[e.active=1]=`active`,e[e.inactive=0]=`inactive`,e}({})})))()}export{n,r,t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,i as n,n as r,t as i}from"./slice--bkAY39k.js";var a;function o(){return(o=e((()=>{n(),i(),a=()=>t(r)})))()}export{a as n,o as t};
