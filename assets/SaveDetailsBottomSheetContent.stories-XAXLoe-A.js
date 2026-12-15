@@ -1,0 +1,16 @@
+import{n as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./jsx-runtime-BB9-612F.js";import{A as n,O as r}from"./service-BdAezOYC.js";import{n as i,t as a}from"./Column-DBnE2hYj.js";import{n as o,t as s}from"./Phrase-Bw7XLuTO.js";import{n as c,t as l}from"./Title-C6ZJJcea.js";import{n as u,t as d}from"./Row-BmfK4LfA.js";import{n as f,t as p}from"./Button-DiuLTy1L.js";import{n as m,t as h}from"./Box-BxbUKbkI.js";import{n as g,t as _}from"./Paragraph-29N3wEVc.js";import{n as v,t as y}from"./SingleSelectable-C3B0p9Fv.js";import{a as b,n as x,o as S,r as C}from"./index.esm-VbUden9Z.js";import{n as w,t as T}from"./useBottomSheet-BEIXiLz5.js";import{n as E,t as D}from"./useSetSecureItem-CmIiZEh7.js";import{n as O,t as k}from"./useGetSecureItem-DHL_yBUJ.js";var A,j;function M(){return(M=e((()=>{C(),T(),f(),m(),v(),i(),u(),g(),o(),c(),k(),D(),n(),A=t(),j=()=>{let{close:e}=w(),t=E(),{item:n}=O(r.userPhone),{item:i}=O(r.userEmail),{watch:o}=S(),c=o(`email`),u=o(`phone`),f=c!==i&&!!c,m=u!==n&&!!u;return(0,A.jsx)(h,{children:(0,A.jsxs)(a,{gutter:`md`,children:[(0,A.jsx)(l,{level:`h4`,text:`Wilt u deze gegevens opslaan?`}),(0,A.jsxs)(a,{gutter:`lg`,children:[!!m&&(0,A.jsx)(a,{gutter:`no`,children:(0,A.jsxs)(y,{children:[(0,A.jsx)(s,{accessible:!1,emphasis:`strong`,children:`Telefoonnummer`}),(0,A.jsx)(s,{accessible:!1,children:u})]})}),!!f&&(0,A.jsx)(a,{gutter:`no`,children:(0,A.jsxs)(y,{children:[(0,A.jsx)(s,{accessible:!1,emphasis:`strong`,children:`E-mailadres`}),(0,A.jsx)(s,{accessible:!1,children:c})]})}),(0,A.jsx)(_,{children:`U vindt deze gegevens onder ‘Mijn gegevens’ in uw profiel. U kunt ze altijd aanpassen.`}),(0,A.jsxs)(d,{align:`between`,flex:1,gutter:`md`,children:[(0,A.jsx)(p,{flex:1,label:`Opslaan`,onPress:()=>{f&&t(r.userEmail,c),m&&t(r.userPhone,u),e()},testID:`UserBottomSheetSaveDetailsSaveButton`}),(0,A.jsx)(p,{flex:1,label:`Niet nu`,onPress:e,testID:`UserBottomSheetSaveDetailsCancelButton`,variant:`secondary`})]})]})]})})}})))()}var N,P,F,I,L,R;function z(){return(z=e((()=>{C(),M(),N=t(),P={component:j,render:e=>{let t=b({values:{phone:e.phone,email:e.email}});return(0,N.jsx)(x,{...t,children:(0,N.jsx)(j,{})})},argTypes:{phone:{control:{type:`text`}},email:{control:{type:`text`}}}},F={args:{phone:`0612345678`,email:`test@amsterdam.nl`}},I={args:{phone:void 0,email:`test@amsterdam.nl`}},L={args:{phone:`0612345678`,email:void 0}},R=[`EmailAndPhone`,`EmailOnly`,`PhoneOnly`],F.parameters={...F.parameters,docs:{...F.parameters?.docs,source:{originalSource:`{
+  args: {
+    phone: '0612345678',
+    email: 'test@amsterdam.nl'
+  }
+}`,...F.parameters?.docs?.source}}},I.parameters={...I.parameters,docs:{...I.parameters?.docs,source:{originalSource:`{
+  args: {
+    phone: undefined,
+    email: 'test@amsterdam.nl'
+  }
+}`,...I.parameters?.docs?.source}}},L.parameters={...L.parameters,docs:{...L.parameters?.docs,source:{originalSource:`{
+  args: {
+    phone: '0612345678',
+    email: undefined
+  }
+}`,...L.parameters?.docs?.source}}}})))()}z();export{F as EmailAndPhone,I as EmailOnly,L as PhoneOnly,R as __namedExportsOrder,P as default};
