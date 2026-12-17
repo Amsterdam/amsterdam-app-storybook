@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{$s as t}from"./iframe-BRuvSDl2.js";import{n,t as r}from"./useNavigation-H0m76qP4.js";var i,a;function o(){return(o=e((()=>{i=t(),r(),a=e=>{let t=n();i.useEffect(()=>t.addListener(`blur`,e),[e,t])}})))()}export{a as n,o as t};

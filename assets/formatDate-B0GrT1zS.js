@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./isDayjsOrDate-jImgeGsn.js";var r;function i(){return(i=e((()=>{n(),r=e=>e?t(e).format(`D MMMM YYYY`):``})))()}export{i as n,r as t};

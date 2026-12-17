@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{$s as t,At as n,Bi as r,Ii as i,Li as a,jt as o,zi as s}from"./iframe-BRuvSDl2.js";var c,l;function u(){return(u=e((()=>{c=t(),r(),o(),i(),l=()=>{let e=a();return c.useCallback((t,r,i,a=s.Error)=>{e.trackException({exception:Error(t),severityLevel:a,properties:{...n(t,i),filename:r}},{})},[e])}})))()}export{l as n,u as t};
