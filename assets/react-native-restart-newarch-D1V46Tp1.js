@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";var t;function n(){return(n=e((()=>{t={Restart:()=>void 0}})))()}export{t as n,n as t};
