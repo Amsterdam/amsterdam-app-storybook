@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Bc as t}from"./iframe-DOUU0ZrD.js";import{n,t as r}from"./useTheme-D2-v01AH.js";var i,a;function o(){return(o=e((()=>{i=t(),r(),a=e=>{let t=n();return i.useMemo(()=>e(t),[e,t])}})))()}export{a as n,o as t};

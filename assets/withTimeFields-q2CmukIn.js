@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Kt as t,qt as n}from"./iframe-JNvnmXGL.js";var r;function i(){return(i=e((()=>{t(),r=(e,{hours:t,minutes:r,seconds:i})=>n(n(n(e,`hour`,t),`minute`,r),`second`,i)})))()}export{r as n,i as t};

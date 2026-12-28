@@ -1,0 +1,16 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Qn as t,Xn as n,Zc as r,nr as i,rr as a}from"./iframe-JNvnmXGL.js";import{n as o,t as s}from"./Column-xeGixMKf.js";import{n as c,t as l}from"./Phrase-DMvjBsFn.js";import{n as u,t as d}from"./Title-8_Svn5BS.js";import{n as f,t as p}from"./Row-8BpxSXRb.js";import{n as m,t as h}from"./Button-SwxUyxm_.js";import{n as g,t as _}from"./Box-DiwX-jBg.js";import{n as v,t as y}from"./SingleSelectable-CZOcPlO9.js";import{a as b,n as x,o as S,r as C}from"./index.esm-BECGuh33.js";import{n as w,t as T}from"./useBottomSheet-Bu-TMHjm.js";import{n as E,t as D}from"./useGetSecureItem-CM0SAYIN.js";import{n as O,t as k}from"./useSetSecureItem-V7J1FDi4.js";var A,j;function M(){return(M=e((()=>{C(),T(),m(),g(),v(),o(),f(),c(),u(),D(),k(),t(),A=r(),j=()=>{let{close:e}=w(),t=O(),{item:r}=E(n.userPhone),{item:i}=E(n.userEmail),{watch:a}=S(),o=a(`email`),c=a(`phone`),u=o!==i&&!!o,f=c!==r&&!!c;return A.jsx(_,{children:A.jsxs(s,{gutter:`md`,children:[A.jsx(d,{level:`h4`,text:`Opgeslagen gegevens vervangen?`}),A.jsxs(s,{gutter:`lg`,children:[!!f&&A.jsxs(A.Fragment,{children:[A.jsx(s,{gutter:`no`,children:A.jsxs(y,{children:[A.jsx(l,{accessible:!1,emphasis:`strong`,children:`Uw huidige telefoonnummer`}),A.jsx(l,{accessible:!1,children:r})]})}),A.jsx(s,{gutter:`no`,children:A.jsxs(y,{children:[A.jsx(l,{accessible:!1,emphasis:`strong`,children:`Gebruikt telefoonnummer`}),A.jsx(l,{accessible:!1,children:c})]})})]}),!!u&&A.jsxs(A.Fragment,{children:[A.jsx(s,{gutter:`no`,children:A.jsxs(y,{children:[A.jsx(l,{accessible:!1,emphasis:`strong`,children:`Uw huidige e-mailadres`}),A.jsx(l,{accessible:!1,children:i})]})}),A.jsx(s,{gutter:`no`,children:A.jsxs(y,{children:[A.jsx(l,{accessible:!1,emphasis:`strong`,children:`Gebruikt e-mailadres`}),A.jsx(l,{accessible:!1,children:o})]})})]}),A.jsxs(p,{align:`between`,flex:1,gutter:`md`,children:[A.jsx(h,{flex:1,label:`Opslaan`,onPress:()=>{u&&t(n.userEmail,o),f&&t(n.userPhone,c),e()},testID:`UserBottomSheetUpdateDetailsSaveButton`}),A.jsx(h,{flex:1,label:`Niet nu`,onPress:e,testID:`UserBottomSheetUpdateDetailsCancelButton`,variant:`secondary`})]})]})]})})}})))()}var N,P,F,I,L,R;function z(){return(z=e((()=>{i(),C(),t(),M(),N=r(),P={component:j,render:e=>{a(n.userPhone,`06-98765643`),a(n.userEmail,`oud@amsterdam.nl`);let t=b({values:{phone:e.phone,email:e.email}});return N.jsx(x,{...t,children:N.jsx(j,{})})},argTypes:{phone:{control:{type:`text`}},email:{control:{type:`text`}}}},F={args:{phone:`0612345678`,email:`test@amsterdam.nl`}},I={args:{phone:void 0,email:`test@amsterdam.nl`}},L={args:{phone:`0612345678`,email:void 0}},R=[`EmailAndPhone`,`EmailOnly`,`PhoneOnly`],F.parameters={...F.parameters,docs:{...F.parameters?.docs,source:{originalSource:`{
+  args: {
+    phone: '0612345678',
+    email: 'test@amsterdam.nl'
+  }
+}`,...F.parameters?.docs?.source}}},I.parameters={...I.parameters,docs:{...I.parameters?.docs,source:{originalSource:`{
+  args: {
+    phone: undefined,
+    email: 'test@amsterdam.nl'
+  }
+}`,...I.parameters?.docs?.source}}},L.parameters={...L.parameters,docs:{...L.parameters?.docs,source:{originalSource:`{
+  args: {
+    phone: '0612345678',
+    email: undefined
+  }
+}`,...L.parameters?.docs?.source}}}})))()}z();export{F as EmailAndPhone,I as EmailOnly,L as PhoneOnly,R as __namedExportsOrder,P as default};

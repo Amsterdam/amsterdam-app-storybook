@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{f as t,hl as n,p as r}from"./iframe-JNvnmXGL.js";var i,a;function o(){return(o=e((()=>{i=n(),r(),a=()=>{let e=i.use(t);if(!e)throw Error(`useBottomSheet must be used within a BottomSheetProvider`);return e}})))()}export{a as n,o as t};

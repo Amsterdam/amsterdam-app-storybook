@@ -1,9 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Ds as t,Os as n,Sc as r,ds as i,fs as a,mo as o}from"./iframe-DOUU0ZrD.js";import{n as s,t as c}from"./MarkerBase-DMqc3VqM.js";var l,u,d,f,p;function m(){return(m=e((()=>{o(),s(),l=r(),u=n.create({wrapper:{alignItems:`center`,justifyContent:`center`,padding:24,backgroundColor:`#d7d7d7`}}),d={component:c,parameters:{backgrounds:{default:`custom-grey0`}}},f={args:{height:40,width:40},render:e=>l.jsx(i,{style:u.wrapper,children:l.jsx(c,{...e})})},p=[`Default`],f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
-  args: {
-    height: 40,
-    width: 40
-  },
-  render: args => <View style={styles.wrapper}>
-      <MapMarkerBase {...args} />
-    </View>
-}`,...f.parameters?.docs?.source}}}})))()}m();export{f as Default,p as __namedExportsOrder,d as default};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Bi as t,Ii as n,Li as r,Vi as i}from"./iframe-JNvnmXGL.js";import{i as a,r as o}from"./isToday-DH-neS2l.js";var s;function c(){return(c=e((()=>{i(),n(),o(),s=(e,t=r())=>a(e)?.equals(t.withTimeZone(`Europe/Amsterdam`).toPlainDate().add({days:1}))??!1})))()}export{s as n,c as t};

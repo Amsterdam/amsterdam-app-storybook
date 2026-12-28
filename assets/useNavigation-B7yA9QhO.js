@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Gc as t,Kc as n}from"./iframe-JNvnmXGL.js";var r;function i(){return(i=e((()=>{t(),r=()=>n()})))()}export{r as n,i as t};
