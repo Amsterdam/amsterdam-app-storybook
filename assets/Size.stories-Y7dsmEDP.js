@@ -1,5 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Ls as t}from"./iframe-yQ9uVgQS.js";import{n,t as r}from"./Size-B7LIfwwb.js";import{n as i,t as a}from"./Phrase-CnqcPz6p.js";import{n as o,r as s,t as c}from"./components-CiNcXmrj.js";var l,u,d,f;function p(){return(p=e((()=>{n(),i(),c(),l=t(),u={component:r},d=e=>l.jsx(r,{...e,children:l.jsx(o,{highlight:!0,children:l.jsx(a,{testID:`Phrase`,children:`Ik accepteer afmetingen`})})}),d.args={maxWidth:128,minHeight:128},f=[`Default`],d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`args => <Size {...args}>
-    <Canvas highlight>
-      <Phrase testID="Phrase">Ik accepteer afmetingen</Phrase>
-    </Canvas>
-  </Size>`,...d.parameters?.docs?.source}}}})))()}p();export{d as Default,f as __namedExportsOrder,u as default};

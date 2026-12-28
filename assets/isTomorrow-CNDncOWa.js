@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Ai as t,Di as n}from"./iframe-DOUU0ZrD.js";import{n as r,t as i}from"./isDayjsOrDate-C3R23kPF.js";var a;function o(){return(o=e((()=>{t(),i(),a=(e,t=n())=>r(e).startOf(`day`).diff(t.startOf(`day`),`day`)===1})))()}export{a as n,o as t};
