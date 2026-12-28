@@ -1,0 +1,55 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Bi as t,Ls as n,Ri as r,ar as i,cs as a,ls as o,or as s,tc as c}from"./iframe-yQ9uVgQS.js";import{n as l,t as u}from"./Column-Eqs4oLsK.js";import{n as d,t as f}from"./Phrase-CnqcPz6p.js";import{n as p,t as m}from"./Title-C83fXIe5.js";import{n as h,t as g}from"./Row-CN9g7fDI.js";import{n as _,t as v}from"./Icon-BHHrYMdV.js";import{n as y,t as b}from"./useTrackException-CvFLQOj-.js";import{n as x,t as ee}from"./Box-DObo53Jr.js";import{n as te,t as S}from"./Notice-CPzKEEgJ.js";import{n as C,t as w}from"./Switch-DwuX7a3-.js";import{n as T,t as E}from"./useAccessibilityAnnounce-C1wSZKEn.js";import{i as D,n as O,r as k,t as A}from"./useNavigateToInstructionsScreen-DOPP32Gq.js";import{i as j,n as M,t as N}from"./deviceRegistration.service-CgsWVIBq.js";var P,F;function I(){return(I=e((()=>{P=()=>null,F=()=>Promise.resolve(null)})))()}var L,R,z;function B(){return(B=e((()=>{I(),L=c(),k(),b(),N(),s(),R=P(),z=()=>{let[e]=M(),[t]=j(),n=y(),{hasPermission:a,requestPermission:o}=D(i.notifications),s=L.useCallback(()=>{F(R).then(t=>{e({firebase_token:t})}).catch(e=>{n(r.registerDevice,`useRegisterDevice.ts`,{error:e})})},[e,n]);return{registerDeviceIfPermitted:L.useCallback((e=!1)=>new Promise((t,n)=>{e?o().then(e=>{e&&s(),t(e)}):(a&&s(),t(a))}),[o,s,a]),unregisterDevice:t}}})))()}var V,H,U,W;function G(){return(G=e((()=>{a(),V=c(),x(),te(),C(),l(),h(),_(),d(),p(),E(),B(),A(),s(),H=n(),U=({children:e})=>H.jsx(ee,{borderColor:`default`,borderStyle:`solid`,borderWidth:`md`,grow:!0,children:e}),W=({description:e,value:t,testID:n,onChange:r,disabled:a,loading:s,error:c})=>{let l=O(i.notifications),d=T(),{registerDeviceIfPermitted:p}=z(),[h,_]=V.useState(!1),y=V.useRef(!1),b=V.useCallback(e=>{_(!0),t?r(!1):p(!0).then(t=>{t?(r(!0),y.current=!1):e===`onPress`?(l(),y.current=!0):y.current=!1}).catch(()=>y.current=!1)},[r,t,p,l]);return V.useEffect(()=>{h&&d(t?`aangezet`:`uitgezet`)},[d,h,t]),o(V.useCallback(()=>{y.current&&b(`onFocus`)},[b])),H.jsxs(u,{gutter:`smd`,children:[H.jsx(w,{accessibilityLabel:`${e} staat ${t?`aan`:`uit`}`,disabled:a,hasLoadingPlaceholder:!0,label:H.jsxs(u,{grow:1,gutter:`sm`,children:[H.jsxs(g,{gutter:`sm`,children:[H.jsx(v,{name:`bell`,size:`lg`,testID:`${n}Icon`}),H.jsx(m,{level:`h5`,text:`Meldingen`})]}),H.jsx(f,{children:e})]}),loading:s,onChange:()=>{b(`onPress`)},testID:`${n}Switch`,value:t,wrapper:U}),!!c&&H.jsx(S,{text:c,variant:`negative`})]})};try{W.displayName=`NotificationToggleBox`,W.__docgenInfo={description:``,displayName:`NotificationToggleBox`,filePath:`/Users/runner/work/1/s/src/components/features/NotificationToggleBox.tsx`,methods:[],props:{description:{defaultValue:null,declarations:[{fileName:`s/src/components/features/NotificationToggleBox.tsx`,name:`TypeLiteral`}],description:``,name:`description`,required:!0,tags:{},type:{name:`string`}},disabled:{defaultValue:null,declarations:[{fileName:`s/src/components/features/NotificationToggleBox.tsx`,name:`TypeLiteral`}],description:``,name:`disabled`,required:!1,tags:{},type:{name:`boolean`}},error:{defaultValue:null,declarations:[{fileName:`s/src/components/features/NotificationToggleBox.tsx`,name:`TypeLiteral`}],description:``,name:`error`,required:!1,tags:{},type:{name:`string`}},loading:{defaultValue:null,declarations:[{fileName:`s/src/components/features/NotificationToggleBox.tsx`,name:`TypeLiteral`}],description:``,name:`loading`,required:!1,tags:{},type:{name:`boolean`}},onChange:{defaultValue:null,declarations:[{fileName:`s/src/components/features/NotificationToggleBox.tsx`,name:`TypeLiteral`}],description:``,name:`onChange`,required:!0,tags:{},type:{name:`(value: boolean) => void`}},value:{defaultValue:null,declarations:[{fileName:`s/src/components/features/NotificationToggleBox.tsx`,name:`TypeLiteral`}],description:``,name:`value`,required:!0,tags:{},type:{name:`boolean`}},testID:{defaultValue:null,declarations:[{fileName:`s/src/components/ui/types.ts`,name:`TypeLiteral`}],description:``,name:`testID`,required:!0,tags:{},type:{name:"`${string}Button` | `${string}Alert` | `${string}Icon` | `${string}Label` | `${string}Value` | `${string}Subtitle` | `${string}ProgressStep` | `${string}Preview` | `${string}OpenImagePicker` | `${string}Sections` | `${string}Entry` | `${string}FullScreenError` | `${string}Screen` | `${string}Field` | `${string}Fract..."}}},tags:{}}}catch{}})))()}var K,q,J,Y,X,Z,Q;function $(){return($=e((()=>{G(),{action:K}=__STORYBOOK_MODULE_ACTIONS__,q={component:W,parameters:{design:{type:`figma`,url:`https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5139-3537&t=p02Fvd5Y2LMm8mP3-4`}}},J={args:{description:`U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.`,testID:`Switch`,value:!0,onChange:K(`onChange`)},parameters:{design:{type:`figma`,url:`https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5679-3301&t=p02Fvd5Y2LMm8mP3-4`}}},Y={args:{description:`U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.`,testID:`Switch`,value:!1,onChange:K(`onChange`)},parameters:{design:{type:`figma`,url:`https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5139-3564&t=p02Fvd5Y2LMm8mP3-4`}}},X={args:{description:`U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.`,testID:`Switch`,value:!1,onChange:K(`onChange`),error:`Meldingen konden niet worden aangezet. Controleer uw internetverbinding en probeer het opnieuw.`},parameters:{design:{type:`figma`,url:`https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5689-3736&t=p02Fvd5Y2LMm8mP3-4`}}},Z={args:{description:`U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.`,testID:`Switch`,value:!1,loading:!0,onChange:K(`onChange`)},parameters:{design:{type:`figma`,url:`https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5678-3242&t=p02Fvd5Y2LMm8mP3-4`}}},Q=[`On`,`Off`,`OffWithError`,`Loading`],J.parameters={...J.parameters,docs:{...J.parameters?.docs,source:{originalSource:`{
+  args: {
+    description: 'U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.',
+    testID: 'Switch',
+    value: true,
+    onChange: action('onChange')
+  },
+  parameters: {
+    design: {
+      type: 'figma',
+      url: 'https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5679-3301&t=p02Fvd5Y2LMm8mP3-4'
+    }
+  }
+}`,...J.parameters?.docs?.source}}},Y.parameters={...Y.parameters,docs:{...Y.parameters?.docs,source:{originalSource:`{
+  args: {
+    description: 'U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.',
+    testID: 'Switch',
+    value: false,
+    onChange: action('onChange')
+  },
+  parameters: {
+    design: {
+      type: 'figma',
+      url: 'https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5139-3564&t=p02Fvd5Y2LMm8mP3-4'
+    }
+  }
+}`,...Y.parameters?.docs?.source}}},X.parameters={...X.parameters,docs:{...X.parameters?.docs,source:{originalSource:`{
+  args: {
+    description: 'U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.',
+    testID: 'Switch',
+    value: false,
+    onChange: action('onChange'),
+    error: 'Meldingen konden niet worden aangezet. Controleer uw internetverbinding en probeer het opnieuw.'
+  },
+  parameters: {
+    design: {
+      type: 'figma',
+      url: 'https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5689-3736&t=p02Fvd5Y2LMm8mP3-4'
+    }
+  }
+}`,...X.parameters?.docs?.source}}},Z.parameters={...Z.parameters,docs:{...Z.parameters?.docs,source:{originalSource:`{
+  args: {
+    description: 'U ontvangt meldingen over ophaaldagen voor ‘Mijn adres’.',
+    testID: 'Switch',
+    value: false,
+    loading: true,
+    onChange: action('onChange')
+  },
+  parameters: {
+    design: {
+      type: 'figma',
+      url: 'https://www.figma.com/design/BEitX3UOKyDPzW84UnmELq/Pushmeldingen?node-id=5678-3242&t=p02Fvd5Y2LMm8mP3-4'
+    }
+  }
+}`,...Z.parameters?.docs?.source}}}})))()}$();export{Z as Loading,Y as Off,X as OffWithError,J as On,Q as __namedExportsOrder,q as default};

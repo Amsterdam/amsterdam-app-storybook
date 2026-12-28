@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{Ko as t,qo as n,za as r}from"./iframe-CmmnLaic.js";var i;function a(){return(a=e((()=>{r(),i=n.create({grow:{flexGrow:1},shrink:{flexShrink:1}})})))()}export{i as n,a as t};
